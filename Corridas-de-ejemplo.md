@@ -1,0 +1,3 @@
+![Funcionalidad interfaz](https://media.discordapp.net/attachments/780083398214942721/804389511206273134/unknown.png?width=838&height=473)
+
+En la imagen anterior se demuestra como será la interfaz del proyecto y sus principales herramientas del modo diseño y para usar el modo simulación
