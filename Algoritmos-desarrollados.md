@@ -1,4 +1,4 @@
-**Otras Estructuras**
+**Principales algoritmos utilizados**
 
 Para este proyecto se utilizaron varios algoritmos específicos para algunas secciones
 como el ordenamiento ascendiente y descendiente de las resistencias presentes en el
