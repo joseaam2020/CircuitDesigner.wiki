@@ -1,1 +1,1 @@
-![diafgrama](blob:https://web.whatsapp.com/0af15d5c-ea56-4114-a592-067cd3f1528d)
+![diagrama](https://cdn.discordapp.com/attachments/767525789885005824/805072164398301184/0af15d5c-ea56-4114-a592-067cd3f1528d.png)
