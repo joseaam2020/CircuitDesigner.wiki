@@ -29,8 +29,10 @@ definir cuál es el camino con menor tensión en el circuito.
 
 [1] CC. A. R. Hoare, “Quicksort,” The Computer Journal, vol. 5, no. 1, pp. 10–16, Jan.
 1962.
+
 [2] Chhatwani, P., Insertion Sort with its Enhancement. International Journal of
 Computer Science and Mobile Computing, vol. 3, no. 3) pp.801-806. 2014.
 12
+
 [3] Y.-zhou Chen, S.-fei Shen, T. Chen, and R. Yang, “Path Optimizing Study for Vehicles
 Evacuation Based on Dijkstra algorithm,” Procedia Engineering, pp. 159–165, 2014.
