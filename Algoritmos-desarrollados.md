@@ -8,12 +8,12 @@ cada elemento de la lista para encontrar su posición indicada, consiste en un a
 ordenamiento que se utiliza para ordenar la lista donde se encuentran las tensiones de las
 resistencias en el proyecto, en este algoritmo se toman en subgrupos de orden/desorden y
 poco a poco se van haciendo los cambios de posición necesarios hasta llevar la lista al 
-4
 ordenamiento total. Otro algoritmo utilizado en este proyecto es el “quick sort”, el cual en
 [1] CC. A. R. Hoare describe como el uso de particiones de un grupo según un elemento
 pivote que divide la lista en sublistas que de manera rápida iría ordenando subgrupo por
 subgrupo hasta unir todas las sublistas en la lista principal donde devolvería el conjunto ya
 ordenado de la manera que se requiera.
+
 El uso del algoritmo de Dijkstra descrito por Y.-zhou Chen, S.-fei Shen, T. Chen, etc. [3]
 como ciclos a través de un grupo de elementos en el cual todos empiezan como valores
 provisionales y posteriormente se convierten en valores permanentes al hacer
