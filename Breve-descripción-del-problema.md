@@ -1,1 +1,5 @@
-asd
+Circuit designer es un programa para simular circuitos desarrollado en python, este se compone de varias estructuras para poder colocar componentes en una interfaz en modo diseño y posteriormente activar el modo simulación que es donde el programa le permitiría al usuario observar el flujo de corriente por todo un circuito que este realice en modo diseño.
+
+Facilita varios aspectos importantes para ingresar fuentes, resistencias y divisiones y a partir de estas realizar las conexiones por medio de otras estructuras de datos para facilitar el manejo de información trasladada entre nodos. Las estructuras de datos permiten que los compontentes y sus cables se comuniquen y pasen información a toda la red que el usuario genere en el modo simulación.
+
+El programa también facilitará un modo exportación y importación donde va a generar un texto en un archivo aparte que va a indicar las conexiones del circuito por medio de un netlist file.
