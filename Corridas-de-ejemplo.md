@@ -3,3 +3,5 @@
 En la imagen anterior se demuestra como será la interfaz del proyecto y sus principales herramientas del modo diseño y para usar el modo simulación
 
 ![Se agregaron las resistencias, fuentes y divisiones](https://media.discordapp.net/attachments/780083398214942721/804478343650869248/unknown.png?width=838&height=473)
+
+![nombres de resistencias](https://media.discordapp.net/attachments/780083398214942721/804970890550181908/unknown.png?width=838&height=473)
