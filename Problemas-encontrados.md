@@ -1,1 +1,3 @@
-qws
+**Algoritmo de Dijkstra**
+
+El algoritmo de Dijkstra se presentó como una gran dificultad a desarrollar ya que a pesar de ser simple este no se ajustaba de manera adecuada al grafo que ya se había desarrollado y la implementación de este se terminó tornando imposible después de varios intentos, este algoritmo requería la creación de más datos en los nodos y la manera en que se solucionó el problema no nos permitió implementarlo directamente al grafo de la manera que se requirió.
